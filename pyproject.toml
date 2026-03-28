@@ -1,0 +1,14 @@
+[project]
+name = "sports-value-bot"
+version = "1.0.0"
+description = "Telegram bot for FanDuel/DraftKings value bet detection with AI validation"
+requires-python = ">=3.12"
+dependencies = [
+    "python-telegram-bot[job-queue]>=21.6",
+    "aiohttp>=3.10",
+    "pytz>=2024.2",
+    "python-dotenv>=1.0",
+]
+
+[project.scripts]
+bot = "bot:main"
